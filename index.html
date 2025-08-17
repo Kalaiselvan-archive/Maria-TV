@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spiritual TV Channel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Spiritual TV Channel</h1>
+  <span class="menu-toggle">&#9776;</span>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="announcements.html">Announcements</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="videos.html">Videos</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="container">
+  <div class="card">
+    <h2>Welcome</h2>
+    <p>Welcome to our Christian Spiritual TV Channel – spreading the Word of God through media, worship, and spiritual guidance.</p>
+  </div>
+  <div class="card">
+    <h2>Latest Highlight</h2>
+    <iframe width="100%" height="315" src="https://www.youtube.com/embed/ysz5S6PUM-U" frameborder="0" allowfullscreen></iframe>
+  </div>
+</div>
+<footer>© 2025 Spiritual TV Channel. All rights reserved.</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.querySelector(".menu-toggle");
+  const navMenu = document.querySelector("nav ul");
+  toggle.addEventListener("click", () => { navMenu.classList.toggle("show"); });
+});
+</script>
+</body>
+</html>

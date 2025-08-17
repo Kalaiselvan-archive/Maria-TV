@@ -1,0 +1,95 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9f9 url("images/body-bg.png") no-repeat center/cover;
+  background-attachment: fixed;
+  color: #333;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1; /* pushes footer down */
+}
+
+
+header {
+  background: linear-gradient(rgba(90,141,238,0.8), rgba(123,185,249,0.8)),
+              url("images/header-bg.jpg") no-repeat center/cover;
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* Navigation */
+nav { margin-top: 0.5rem; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+nav li { margin: 0.5rem; }
+nav a { color: white; text-decoration: none; font-weight: 500; font-size: 1rem; }
+nav a:hover { text-decoration: underline; }
+
+/* Hamburger Menu */
+.menu-toggle {
+  display: none;
+  position: absolute;
+  top: 1.2rem;
+  right: 1.5rem;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.container { width: 90%; margin: auto; padding: 1.5rem; }
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  width: 90%;
+}
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.gallery img { width: 100%; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+
+.event {
+  padding: 1rem;
+  border-left: 5px solid #5a8dee;
+  margin-bottom: 1rem;
+  background: #fff;
+  border-radius: 8px;
+}
+
+footer {
+  background: linear-gradient(rgba(90,141,238,0.9), rgba(123,185,249,0.9)),
+              url("images/footer-bg.jpg") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 { font-size: 1.5rem; }
+  nav ul { display: none; flex-direction: column; background: #5a8dee; position: absolute; top: 65px; right: 0; width: 100%; text-align: center; padding: 1rem 0; }
+  nav ul.show { display: flex; }
+  nav li { margin: 1rem 0; }
+  .menu-toggle { display: block; }
+  iframe { height: 200px; }
+}
+

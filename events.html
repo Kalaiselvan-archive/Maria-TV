@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Events</h1>
+  <span class="menu-toggle">&#9776;</span>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="announcements.html">Announcements</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="videos.html">Videos</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="container">
+  <div class="event"><h3>Christmas Special</h3><p>Date: Dec 25, 2025 – Join us for worship and celebration.</p></div>
+  <div class="event"><h3>Easter Service</h3><p>Date: Apr 20, 2026 – Celebrate the Resurrection with us.</p></div>
+</div>
+<footer>© 2025 Spiritual TV Channel. All rights reserved.</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelector(".menu-toggle").addEventListener("click", () => {
+    document.querySelector("nav ul").classList.toggle("show");
+  });
+});
+</script>
+</body>
+</html>
